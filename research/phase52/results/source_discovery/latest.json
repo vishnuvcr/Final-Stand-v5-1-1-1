@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "timestamp_utc": "2026-11-28T12:14:25.117349+00:00",
+  "timestamp_utc": "2026-11-29T12:27:06.997442+00:00",
   "status": "SOURCE_DISCOVERY_ONLY_NOT_BACKTEST_EVIDENCE",
   "credentials_present": {
     "HF_TOKEN": true,
@@ -17,7 +17,7 @@
         {
           "id": "hariballabh/india-index-options-1m",
           "last_modified": "2026-11-06T20:50:03.000Z",
-          "downloads": 37730,
+          "downloads": 37802,
           "likes": 1,
           "tags": [
             "language:en",
@@ -41,7 +41,7 @@
         {
           "id": "thetrademarkk/india-index-options-1m",
           "last_modified": "2026-07-12T18:21:26.000Z",
-          "downloads": 20094,
+          "downloads": 19773,
           "likes": 13,
           "tags": [
             "language:en",
@@ -65,7 +65,7 @@
         {
           "id": "professorRakesh/india-index-options-1m",
           "last_modified": "2026-11-06T14:08:43.000Z",
-          "downloads": 778,
+          "downloads": 786,
           "likes": 0,
           "tags": [
             "language:en",
@@ -89,7 +89,7 @@
         {
           "id": "codepyx23/india-index-options-1m",
           "last_modified": "2026-09-08T19:30:45.000Z",
-          "downloads": 245,
+          "downloads": 248,
           "likes": 1,
           "tags": [
             "language:en",
@@ -113,7 +113,7 @@
         {
           "id": "bsakash137/india-index-options-1m",
           "last_modified": "2026-11-17T16:49:04.000Z",
-          "downloads": 159,
+          "downloads": 216,
           "likes": 0,
           "tags": [
             "language:en",
@@ -137,7 +137,7 @@
         {
           "id": "RahulRao44/india-index-options-1m",
           "last_modified": "2026-11-15T21:08:18.000Z",
-          "downloads": 121,
+          "downloads": 123,
           "likes": 0,
           "tags": [
             "language:en",
@@ -185,8 +185,8 @@
       "sources": [
         {
           "id": "average-developer/stocks-INDIAVIX-1D-candles",
-          "last_modified": "2026-11-27T22:50:51.000Z",
-          "downloads": 392,
+          "last_modified": "2026-11-28T22:47:37.000Z",
+          "downloads": 403,
           "likes": 0,
           "tags": [
             "size_categories:n<1K",
@@ -278,7 +278,7 @@
           "full_name": "Srinath-exe/stratify-mcp",
           "description": "MCP server for backtesting NIFTY and SENSEX options strategies on real 1-minute data, from ChatGPT, Claude or any MCP client",
           "default_branch": "main",
-          "pushed_at": "2026-11-24T10:00:51Z",
+          "pushed_at": "2026-11-29T04:23:21Z",
           "stars": 2,
           "license": "NOASSERTION",
           "url": "https://github.com/Srinath-exe/stratify-mcp"
@@ -458,7 +458,7 @@
           "full_name": "mevishalsonawane-ai/options-lab",
           "description": "Net-of-cost research harness for intraday Indian index options, and the one strategy that survived it.",
           "default_branch": "main",
-          "pushed_at": "2026-11-27T17:10:57Z",
+          "pushed_at": "2026-11-29T11:52:37Z",
           "stars": 0,
           "license": null,
           "url": "https://github.com/mevishalsonawane-ai/options-lab"
@@ -564,5 +564,5 @@
     }
   ],
   "interpretation": "Search results are unverified discovery leads. A candidate only enters numerical testing after exact rules, data provenance, licensing and timestamp/contract coverage are audited. Do not treat stars, downloads, video views or author P&L claims as evidence.",
-  "new_unique_source_leads_added": 1
+  "new_unique_source_leads_added": 0
 }
