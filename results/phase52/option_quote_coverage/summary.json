@@ -1,6 +1,6 @@
 {
   "status": "OPTION_QUOTE_COVERAGE_AUDIT_COMPLETE",
-  "created_at_utc": "2026-11-29T12:24:30.672135+00:00",
+  "created_at_utc": "2026-11-30T14:15:27.393374+00:00",
   "dataset": "thetrademarkk/india-index-options-1m",
   "dataset_revision": "0f4800e43e6f96cec0794369d78eb4d3c4211ef5",
   "expected_event_rows": 1068,

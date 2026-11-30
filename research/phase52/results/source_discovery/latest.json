@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "timestamp_utc": "2026-11-29T12:27:06.997442+00:00",
+  "timestamp_utc": "2026-11-30T14:18:55.977063+00:00",
   "status": "SOURCE_DISCOVERY_ONLY_NOT_BACKTEST_EVIDENCE",
   "credentials_present": {
     "HF_TOKEN": true,
@@ -17,7 +17,7 @@
         {
           "id": "hariballabh/india-index-options-1m",
           "last_modified": "2026-11-06T20:50:03.000Z",
-          "downloads": 37802,
+          "downloads": 37843,
           "likes": 1,
           "tags": [
             "language:en",
@@ -41,7 +41,7 @@
         {
           "id": "thetrademarkk/india-index-options-1m",
           "last_modified": "2026-07-12T18:21:26.000Z",
-          "downloads": 19773,
+          "downloads": 19870,
           "likes": 13,
           "tags": [
             "language:en",
@@ -65,7 +65,7 @@
         {
           "id": "professorRakesh/india-index-options-1m",
           "last_modified": "2026-11-06T14:08:43.000Z",
-          "downloads": 786,
+          "downloads": 787,
           "likes": 0,
           "tags": [
             "language:en",
@@ -89,7 +89,7 @@
         {
           "id": "codepyx23/india-index-options-1m",
           "last_modified": "2026-09-08T19:30:45.000Z",
-          "downloads": 248,
+          "downloads": 439,
           "likes": 1,
           "tags": [
             "language:en",
@@ -113,7 +113,7 @@
         {
           "id": "bsakash137/india-index-options-1m",
           "last_modified": "2026-11-17T16:49:04.000Z",
-          "downloads": 216,
+          "downloads": 240,
           "likes": 0,
           "tags": [
             "language:en",
@@ -137,7 +137,7 @@
         {
           "id": "RahulRao44/india-index-options-1m",
           "last_modified": "2026-11-15T21:08:18.000Z",
-          "downloads": 123,
+          "downloads": 125,
           "likes": 0,
           "tags": [
             "language:en",
@@ -185,8 +185,8 @@
       "sources": [
         {
           "id": "average-developer/stocks-INDIAVIX-1D-candles",
-          "last_modified": "2026-11-28T22:47:37.000Z",
-          "downloads": 403,
+          "last_modified": "2026-11-29T23:30:56.000Z",
+          "downloads": 402,
           "likes": 0,
           "tags": [
             "size_categories:n<1K",
@@ -211,6 +211,24 @@
       "query_url": "https://api.github.com/search/repositories?q=NIFTY+options+backtest&per_page=20&sort=updated",
       "status": "OK",
       "sources": [
+        {
+          "full_name": "gokuls456/straddlecore",
+          "description": "NIFTY options backtest studio + Telegram strategy signal alerts",
+          "default_branch": "main",
+          "pushed_at": "2026-11-30T10:10:20Z",
+          "stars": 0,
+          "license": null,
+          "url": "https://github.com/gokuls456/straddlecore"
+        },
+        {
+          "full_name": "Viprasol-Tech/claude-options-trading-skills",
+          "description": "Free Claude Code skills for options software: Greeks and implied volatility, exact multi-leg payoffs, option chain data, spread orders on IBKR/Alpaca/Tradier/Kite, NSE & SEBI F&O rules, honest options backtests.",
+          "default_branch": "main",
+          "pushed_at": "2026-11-29T15:33:33Z",
+          "stars": 0,
+          "license": "MIT",
+          "url": "https://github.com/Viprasol-Tech/claude-options-trading-skills"
+        },
         {
           "full_name": "DARSHAN120806/neuravol-forecast",
           "description": "Neural forecasting of the NIFTY 50 implied-volatility surface: NSE data pipeline, SVI surfaces, GRU factor model, walk-forward tests, options backtest and Streamlit dashboard.",
@@ -239,15 +257,6 @@
           "url": "https://github.com/KartikPawar1411/nifty-options-volatility-lab"
         },
         {
-          "full_name": "gokuls456/straddlecore",
-          "description": "NIFTY options backtest studio + Telegram strategy signal alerts",
-          "default_branch": "main",
-          "pushed_at": "2026-11-27T10:10:26Z",
-          "stars": 0,
-          "license": null,
-          "url": "https://github.com/gokuls456/straddlecore"
-        },
-        {
           "full_name": "kunnjganatraa/nifty-options-backtest",
           "description": "Nifty weekly short strangle backtest: 72.4% win rate net loss. Code and trade log.",
           "default_branch": "main",
@@ -255,15 +264,6 @@
           "stars": 0,
           "license": null,
           "url": "https://github.com/kunnjganatraa/nifty-options-backtest"
-        },
-        {
-          "full_name": "Viprasol-Tech/claude-options-trading-skills",
-          "description": "Free Claude Code skills for options software: Greeks and implied volatility, exact multi-leg payoffs, option chain data, spread orders on IBKR/Alpaca/Tradier/Kite, NSE & SEBI F&O rules, honest options backtests.",
-          "default_branch": "main",
-          "pushed_at": "2026-11-25T13:54:57Z",
-          "stars": 0,
-          "license": "MIT",
-          "url": "https://github.com/Viprasol-Tech/claude-options-trading-skills"
         },
         {
           "full_name": "shivam61/nifty-options-backtester",
@@ -458,7 +458,7 @@
           "full_name": "mevishalsonawane-ai/options-lab",
           "description": "Net-of-cost research harness for intraday Indian index options, and the one strategy that survived it.",
           "default_branch": "main",
-          "pushed_at": "2026-11-29T11:52:37Z",
+          "pushed_at": "2026-11-30T11:04:55Z",
           "stars": 0,
           "license": null,
           "url": "https://github.com/mevishalsonawane-ai/options-lab"
@@ -468,7 +468,7 @@
           "description": "Claude skills for intraday trading on NSE/BSE: index charts, option chain analytics, F&O strategies incl. option selling, sizing in lots with Indian charges, a PASS/BLOCK risk gate and broker-neutral tickets. Never places orders.",
           "default_branch": "main",
           "pushed_at": "2026-11-04T16:41:38Z",
-          "stars": 2,
+          "stars": 1,
           "license": "MIT",
           "url": "https://github.com/iamsanaur/indian-day-trader"
         },
