@@ -1,14 +1,14 @@
 {
   "grid_version": "phase52-grid-v1.3",
-  "next_offset": 1760000,
-  "last_start_offset": 1735000,
+  "next_offset": 1785000,
+  "last_start_offset": 1760000,
   "last_shard_size": 25000,
   "requested_shard_size": 25000,
   "total_configurations": 9379584,
-  "shard_sha256": "0d5323c264248262811af6afc64aac377b28fde1153ac6434311f86baeb4f5fe",
+  "shard_sha256": "d7b57ffe50a9d2b62717c7f97c3bc97283eb61414eb92ab77b349323b7474a06",
   "configuration_enumeration_complete": false,
   "status": "ENUMERATED_NOT_BACKTESTED",
-  "last_run_id": "47268166482",
-  "updated_at_utc": "2026-12-04T04:52:15.361701+00:00",
+  "last_run_id": "47519320377",
+  "updated_at_utc": "2026-12-05T12:36:32.460021+00:00",
   "interpretation": "The offset records deterministic grid enumeration only. It is not a completed replay count and must not be reported as a number of tested strategies."
 }
