@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "timestamp_utc": "2026-12-07T14:08:26.878898+00:00",
+  "timestamp_utc": "2026-12-08T14:53:28.146224+00:00",
   "status": "SOURCE_DISCOVERY_ONLY_NOT_BACKTEST_EVIDENCE",
   "credentials_present": {
     "HF_TOKEN": true,
@@ -17,7 +17,7 @@
         {
           "id": "hariballabh/india-index-options-1m",
           "last_modified": "2026-11-06T20:50:03.000Z",
-          "downloads": 38041,
+          "downloads": 38244,
           "likes": 1,
           "tags": [
             "language:en",
@@ -41,7 +41,7 @@
         {
           "id": "thetrademarkk/india-index-options-1m",
           "last_modified": "2026-07-12T18:21:26.000Z",
-          "downloads": 22905,
+          "downloads": 28359,
           "likes": 16,
           "tags": [
             "language:en",
@@ -65,7 +65,7 @@
         {
           "id": "professorRakesh/india-index-options-1m",
           "last_modified": "2026-11-06T14:08:43.000Z",
-          "downloads": 840,
+          "downloads": 853,
           "likes": 0,
           "tags": [
             "language:en",
@@ -89,7 +89,7 @@
         {
           "id": "bsakash137/india-index-options-1m",
           "last_modified": "2026-11-17T16:49:04.000Z",
-          "downloads": 503,
+          "downloads": 624,
           "likes": 0,
           "tags": [
             "language:en",
@@ -113,7 +113,7 @@
         {
           "id": "codepyx23/india-index-options-1m",
           "last_modified": "2026-09-08T19:30:45.000Z",
-          "downloads": 453,
+          "downloads": 458,
           "likes": 1,
           "tags": [
             "language:en",
@@ -137,7 +137,7 @@
         {
           "id": "RahulRao44/india-index-options-1m",
           "last_modified": "2026-11-15T21:08:18.000Z",
-          "downloads": 129,
+          "downloads": 130,
           "likes": 0,
           "tags": [
             "language:en",
@@ -161,7 +161,7 @@
         {
           "id": "Dhanush287/india-index-options-1m",
           "last_modified": "2026-12-04T14:23:10.000Z",
-          "downloads": 29,
+          "downloads": 54,
           "likes": 0,
           "tags": [
             "language:en",
@@ -183,9 +183,33 @@
           "url": "https://huggingface.co/datasets/Dhanush287/india-index-options-1m"
         },
         {
+          "id": "sarVesh1233/india-index-options-1m",
+          "last_modified": "2026-12-06T19:41:30.000Z",
+          "downloads": 32,
+          "likes": 0,
+          "tags": [
+            "language:en",
+            "license:cc-by-nc-4.0",
+            "size_categories:100M<n<1B",
+            "format:parquet",
+            "modality:tabular",
+            "modality:text",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "finance",
+            "options",
+            "india",
+            "nifty"
+          ],
+          "url": "https://huggingface.co/datasets/sarVesh1233/india-index-options-1m"
+        },
+        {
           "id": "bheekharam005/india-index-options-1m",
           "last_modified": "2026-12-03T14:11:56.000Z",
-          "downloads": 26,
+          "downloads": 30,
           "likes": 0,
           "tags": [
             "language:en",
@@ -209,7 +233,7 @@
         {
           "id": "Ashishkumarchauhan/india-index-options-1m",
           "last_modified": "2026-12-06T08:47:50.000Z",
-          "downloads": 0,
+          "downloads": 28,
           "likes": 0,
           "tags": [
             "language:en",
@@ -229,30 +253,6 @@
             "nifty"
           ],
           "url": "https://huggingface.co/datasets/Ashishkumarchauhan/india-index-options-1m"
-        },
-        {
-          "id": "sarVesh1233/india-index-options-1m",
-          "last_modified": "2026-12-06T19:41:30.000Z",
-          "downloads": 0,
-          "likes": 0,
-          "tags": [
-            "language:en",
-            "license:cc-by-nc-4.0",
-            "size_categories:100M<n<1B",
-            "format:parquet",
-            "modality:tabular",
-            "modality:text",
-            "library:datasets",
-            "library:dask",
-            "library:polars",
-            "library:mlcroissant",
-            "region:us",
-            "finance",
-            "options",
-            "india",
-            "nifty"
-          ],
-          "url": "https://huggingface.co/datasets/sarVesh1233/india-index-options-1m"
         }
       ],
       "result_count": 10
@@ -281,8 +281,8 @@
       "sources": [
         {
           "id": "average-developer/stocks-INDIAVIX-1D-candles",
-          "last_modified": "2026-12-06T23:40:17.000Z",
-          "downloads": 419,
+          "last_modified": "2026-12-08T01:22:43.000Z",
+          "downloads": 436,
           "likes": 0,
           "tags": [
             "size_categories:n<1K",
@@ -311,10 +311,37 @@
           "full_name": "gokuls456/straddlecore",
           "description": "NIFTY options backtest studio + Telegram strategy signal alerts",
           "default_branch": "main",
-          "pushed_at": "2026-12-07T10:10:27Z",
+          "pushed_at": "2026-12-08T10:10:02Z",
           "stars": 0,
           "license": null,
           "url": "https://github.com/gokuls456/straddlecore"
+        },
+        {
+          "full_name": "DARSHAN120806/neuravol-forecast",
+          "description": "Neural forecasting of the NIFTY 50 implied-volatility surface: NSE data pipeline, SVI surfaces, GRU factor model, walk-forward tests, options backtest and Streamlit dashboard.",
+          "default_branch": "main",
+          "pushed_at": "2026-12-08T03:34:10Z",
+          "stars": 2,
+          "license": null,
+          "url": "https://github.com/DARSHAN120806/neuravol-forecast"
+        },
+        {
+          "full_name": "karbburn/nifty-option-simulator",
+          "description": "A research and backtesting tool for NIFTY 50 that measures weekday‑pair gap probabilities, converts them into CE/PE trade rules, prices options with Black–Scholes, manages trades through a GTT‑style premium‑percentage exit ladder, and reports results , including their limitations.",
+          "default_branch": "main",
+          "pushed_at": "2026-12-08T02:55:58Z",
+          "stars": 2,
+          "license": null,
+          "url": "https://github.com/karbburn/nifty-option-simulator"
+        },
+        {
+          "full_name": "Viprasol-Tech/claude-options-trading-skills",
+          "description": "Free Claude Code skills for options software: Greeks and implied volatility, exact multi-leg payoffs, option chain data, spread orders on IBKR/Alpaca/Tradier/Kite, NSE & SEBI F&O rules, honest options backtests.",
+          "default_branch": "main",
+          "pushed_at": "2026-12-08T00:40:24Z",
+          "stars": 0,
+          "license": "MIT",
+          "url": "https://github.com/Viprasol-Tech/claude-options-trading-skills"
         },
         {
           "full_name": "KartikPawar1411/nifty-options-volatility-lab",
@@ -333,33 +360,6 @@
           "stars": 1,
           "license": "NOASSERTION",
           "url": "https://github.com/Ved-Aghera-15/dhan-nifty-sensex-options-1min"
-        },
-        {
-          "full_name": "DARSHAN120806/neuravol-forecast",
-          "description": "Neural forecasting of the NIFTY 50 implied-volatility surface: NSE data pipeline, SVI surfaces, GRU factor model, walk-forward tests, options backtest and Streamlit dashboard.",
-          "default_branch": "main",
-          "pushed_at": "2026-12-04T22:02:07Z",
-          "stars": 2,
-          "license": null,
-          "url": "https://github.com/DARSHAN120806/neuravol-forecast"
-        },
-        {
-          "full_name": "karbburn/nifty-option-simulator",
-          "description": "A research and backtesting tool for NIFTY 50 that measures weekday‑pair gap probabilities, converts them into CE/PE trade rules, prices options with Black–Scholes, manages trades through a GTT‑style premium‑percentage exit ladder, and reports results , including their limitations.",
-          "default_branch": "main",
-          "pushed_at": "2026-12-04T21:27:35Z",
-          "stars": 2,
-          "license": null,
-          "url": "https://github.com/karbburn/nifty-option-simulator"
-        },
-        {
-          "full_name": "Viprasol-Tech/claude-options-trading-skills",
-          "description": "Free Claude Code skills for options software: Greeks and implied volatility, exact multi-leg payoffs, option chain data, spread orders on IBKR/Alpaca/Tradier/Kite, NSE & SEBI F&O rules, honest options backtests.",
-          "default_branch": "main",
-          "pushed_at": "2026-12-02T14:07:22Z",
-          "stars": 0,
-          "license": "MIT",
-          "url": "https://github.com/Viprasol-Tech/claude-options-trading-skills"
         },
         {
           "full_name": "kunnjganatraa/nifty-options-backtest",
@@ -554,7 +554,7 @@
           "full_name": "mevishalsonawane-ai/options-lab",
           "description": "Net-of-cost research harness for intraday Indian index options, and the one strategy that survived it.",
           "default_branch": "main",
-          "pushed_at": "2026-12-07T11:56:14Z",
+          "pushed_at": "2026-12-07T19:12:02Z",
           "stars": 0,
           "license": null,
           "url": "https://github.com/mevishalsonawane-ai/options-lab"
@@ -669,5 +669,5 @@
     }
   ],
   "interpretation": "Search results are unverified discovery leads. A candidate only enters numerical testing after exact rules, data provenance, licensing and timestamp/contract coverage are audited. Do not treat stars, downloads, video views or author P&L claims as evidence.",
-  "new_unique_source_leads_added": 1
+  "new_unique_source_leads_added": 0
 }
