@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "timestamp_utc": "2026-12-16T14:54:35.588606+00:00",
+  "timestamp_utc": "2026-12-17T10:26:20.191975+00:00",
   "status": "SOURCE_DISCOVERY_ONLY_NOT_BACKTEST_EVIDENCE",
   "credentials_present": {
     "HF_TOKEN": true,
@@ -332,22 +332,49 @@
       "status": "OK",
       "sources": [
         {
+          "full_name": "gokuls456/straddlecore",
+          "description": "NIFTY options backtest studio + Telegram strategy signal alerts",
+          "default_branch": "main",
+          "pushed_at": "2026-12-17T10:10:27Z",
+          "stars": 0,
+          "license": null,
+          "url": "https://github.com/gokuls456/straddlecore"
+        },
+        {
+          "full_name": "abhayshakya1/NSE-derivatives-skills",
+          "description": "Claude Code skills and a research codebase for Indian index & stock derivatives (NSE/BSE): realistic costs, registered backtests, read-only Upstox data and a paper-trading desk.",
+          "default_branch": "main",
+          "pushed_at": "2026-12-17T09:58:55Z",
+          "stars": 0,
+          "license": "MIT",
+          "url": "https://github.com/abhayshakya1/NSE-derivatives-skills"
+        },
+        {
+          "full_name": "DARSHAN120806/neuravol-forecast",
+          "description": "Neural forecasting of the NIFTY 50 implied-volatility surface: NSE data pipeline, SVI surfaces, GRU factor model, walk-forward tests, options backtest and Streamlit dashboard.",
+          "default_branch": "main",
+          "pushed_at": "2026-12-16T22:13:58Z",
+          "stars": 2,
+          "license": null,
+          "url": "https://github.com/DARSHAN120806/neuravol-forecast"
+        },
+        {
+          "full_name": "karbburn/nifty-option-simulator",
+          "description": "A research and backtesting tool for NIFTY 50 that measures weekday‑pair gap probabilities, converts them into CE/PE trade rules, prices options with Black–Scholes, manages trades through a GTT‑style premium‑percentage exit ladder, and reports results , including their limitations.",
+          "default_branch": "main",
+          "pushed_at": "2026-12-16T21:40:08Z",
+          "stars": 2,
+          "license": null,
+          "url": "https://github.com/karbburn/nifty-option-simulator"
+        },
+        {
           "full_name": "karamveer7ue/live-algo-coding",
           "description": "Intraday options algo trading web app (Nifty/Sensex, SMA crossover) on the Kotak Neo API, with paper, live and backtest modes",
           "default_branch": "main",
           "pushed_at": "2026-12-16T13:34:05Z",
-          "stars": 0,
+          "stars": 1,
           "license": null,
           "url": "https://github.com/karamveer7ue/live-algo-coding"
-        },
-        {
-          "full_name": "gokuls456/straddlecore",
-          "description": "NIFTY options backtest studio + Telegram strategy signal alerts",
-          "default_branch": "main",
-          "pushed_at": "2026-12-16T10:10:15Z",
-          "stars": 0,
-          "license": null,
-          "url": "https://github.com/gokuls456/straddlecore"
         },
         {
           "full_name": "helloupendra/algorithmic-trading-engine",
@@ -357,24 +384,6 @@
           "stars": 4,
           "license": "NOASSERTION",
           "url": "https://github.com/helloupendra/algorithmic-trading-engine"
-        },
-        {
-          "full_name": "DARSHAN120806/neuravol-forecast",
-          "description": "Neural forecasting of the NIFTY 50 implied-volatility surface: NSE data pipeline, SVI surfaces, GRU factor model, walk-forward tests, options backtest and Streamlit dashboard.",
-          "default_branch": "main",
-          "pushed_at": "2026-12-16T06:59:35Z",
-          "stars": 2,
-          "license": null,
-          "url": "https://github.com/DARSHAN120806/neuravol-forecast"
-        },
-        {
-          "full_name": "karbburn/nifty-option-simulator",
-          "description": "A research and backtesting tool for NIFTY 50 that measures weekday‑pair gap probabilities, converts them into CE/PE trade rules, prices options with Black–Scholes, manages trades through a GTT‑style premium‑percentage exit ladder, and reports results , including their limitations.",
-          "default_branch": "main",
-          "pushed_at": "2026-12-16T06:29:03Z",
-          "stars": 2,
-          "license": null,
-          "url": "https://github.com/karbburn/nifty-option-simulator"
         },
         {
           "full_name": "picklepoggers/15m-breakout-engine",
@@ -501,15 +510,6 @@
           "stars": 0,
           "license": null,
           "url": "https://github.com/krishansainicool-del/saini-algo-studio"
-        },
-        {
-          "full_name": "VibeCoderMVP/NiftyOptionsBacktest",
-          "description": "Nifty weekly options theta harvest strategy — backtested Jan 2023-Jun 2026 via Dhan API, DuckDB + Parquet",
-          "default_branch": "master",
-          "pushed_at": "2026-11-17T19:15:59Z",
-          "stars": 0,
-          "license": null,
-          "url": "https://github.com/VibeCoderMVP/NiftyOptionsBacktest"
         }
       ],
       "result_count": 20
@@ -574,6 +574,15 @@
       "query_url": "https://api.github.com/search/repositories?q=Indian+index+options+strategy&per_page=20&sort=updated",
       "status": "OK",
       "sources": [
+        {
+          "full_name": "sai29308-max/Aurelius-options-terminal",
+          "description": "Interactive Indian F&O Options Intelligence Terminal featuring a 24+ Strategy Builder with Probability of Profit (POP) & Expiry Payoff Simulator, Black-Scholes & Monte Carlo Models, Open Interest, FII/DII Analytics, and Option Chain.`  Click **Create repository**, then reply **\"Done\"** for Step 2 (uploading `index.html`).",
+          "default_branch": "main",
+          "pushed_at": "2026-12-16T17:12:47Z",
+          "stars": 0,
+          "license": null,
+          "url": "https://github.com/sai29308-max/Aurelius-options-terminal"
+        },
         {
           "full_name": "mevishalsonawane-ai/options-lab",
           "description": "Net-of-cost research harness for intraday Indian index options, and the one strategy that survived it.",
@@ -656,7 +665,7 @@
           "url": "https://github.com/bhardwaj58/squirrel-backtest-engine"
         }
       ],
-      "result_count": 9
+      "result_count": 10
     },
     {
       "source_type": "github_repository_search",
@@ -664,6 +673,15 @@
       "query_url": "https://api.github.com/search/repositories?q=options+backtesting+engine+India&per_page=20&sort=updated",
       "status": "OK",
       "sources": [
+        {
+          "full_name": "mcp-lab-creator/fno-replay",
+          "description": "Deterministic historical replay engine for Indian index options, in Rust. No look-ahead, exact charges, nothing hidden.",
+          "default_branch": "main",
+          "pushed_at": "2026-12-17T08:19:18Z",
+          "stars": 0,
+          "license": "Apache-2.0",
+          "url": "https://github.com/mcp-lab-creator/fno-replay"
+        },
         {
           "full_name": "JATINDHURVE/india-fno-paper-trading",
           "description": "Small, deterministic paper-trading engine for Indian index options and futures: fills at bid/ask, stale-quote guard, one fill per order, MIS square-off, expiry settlement, and dated STT, exchange, SEBI, stamp and GST charges. Standard library only.",
@@ -683,7 +701,7 @@
           "url": "https://github.com/Tanishpd/vrp-options-strategy"
         }
       ],
-      "result_count": 2
+      "result_count": 3
     },
     {
       "source_type": "youtube_video_search",
@@ -693,5 +711,5 @@
     }
   ],
   "interpretation": "Search results are unverified discovery leads. A candidate only enters numerical testing after exact rules, data provenance, licensing and timestamp/contract coverage are audited. Do not treat stars, downloads, video views or author P&L claims as evidence.",
-  "new_unique_source_leads_added": 1
+  "new_unique_source_leads_added": 3
 }
