@@ -1,10 +1,10 @@
 {
   "status": "EOD_FACTOR_SELECTOR_VALIDATION_ONLY_NO_PROMOTION",
-  "created_at_utc": "2026-12-17T10:26:07.426535+00:00",
+  "created_at_utc": "2026-12-18T10:08:44.874255+00:00",
   "dataset_revision": "0f4800e43e6f96cec0794369d78eb4d3c4211ef5",
   "base_matrix_sha256": "76b12c6723affbd33cdd736b04e5bba4172cdd5a1ffe9c04b081f69038a081d1",
-  "eod_feature_manifest_sha256": "8c351955a87e9712df40dc7230e23d2a72558dbb5e58e2b964d57234cd216560",
-  "eod_features_sha256_gzip": "a14819cbbc07a1ad446361ae0824d8ee62738a8ee255e80e795a18b3d59ded4d",
+  "eod_feature_manifest_sha256": "b49fc125d28f0e472a01848ca5ed8cfc7e1638ad9e2bd6b189c0592fe19e31c4",
+  "eod_features_sha256_gzip": "f73d72cc4fd3469a7b364090f2402a02717026a6e114f4a11b494c8265b6beda",
   "event_rows": 256,
   "base_matrix_rows": 9699,
   "matched_event_rows": 256,
