@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "timestamp_utc": "2026-12-19T09:40:49.821215+00:00",
+  "timestamp_utc": "2026-12-20T09:45:38.166015+00:00",
   "status": "SOURCE_DISCOVERY_ONLY_NOT_BACKTEST_EVIDENCE",
   "credentials_present": {
     "HF_TOKEN": true,
@@ -17,7 +17,7 @@
         {
           "id": "thetrademarkk/india-index-options-1m",
           "last_modified": "2026-07-12T18:21:26.000Z",
-          "downloads": 96170,
+          "downloads": 98392,
           "likes": 17,
           "tags": [
             "language:en",
@@ -39,9 +39,57 @@
           "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m"
         },
         {
+          "id": "bheekharam005/india-index-options-1m",
+          "last_modified": "2026-12-03T14:11:56.000Z",
+          "downloads": 4093,
+          "likes": 0,
+          "tags": [
+            "language:en",
+            "license:cc-by-nc-4.0",
+            "size_categories:100M<n<1B",
+            "format:parquet",
+            "modality:tabular",
+            "modality:text",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "finance",
+            "options",
+            "india",
+            "nifty"
+          ],
+          "url": "https://huggingface.co/datasets/bheekharam005/india-index-options-1m"
+        },
+        {
+          "id": "RahulRao44/india-index-options-1m",
+          "last_modified": "2026-11-15T21:08:18.000Z",
+          "downloads": 3167,
+          "likes": 0,
+          "tags": [
+            "language:en",
+            "license:cc-by-nc-4.0",
+            "size_categories:100M<n<1B",
+            "format:parquet",
+            "modality:tabular",
+            "modality:text",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "finance",
+            "options",
+            "india",
+            "nifty"
+          ],
+          "url": "https://huggingface.co/datasets/RahulRao44/india-index-options-1m"
+        },
+        {
           "id": "YuktK86/india-index-options-1m",
           "last_modified": "2026-12-09T11:00:33.000Z",
-          "downloads": 2227,
+          "downloads": 2238,
           "likes": 0,
           "tags": [
             "language:en",
@@ -65,7 +113,7 @@
         {
           "id": "hariballabh/india-index-options-1m",
           "last_modified": "2026-11-06T20:50:03.000Z",
-          "downloads": 2055,
+          "downloads": 1760,
           "likes": 1,
           "tags": [
             "language:en",
@@ -87,33 +135,9 @@
           "url": "https://huggingface.co/datasets/hariballabh/india-index-options-1m"
         },
         {
-          "id": "professorRakesh/india-index-options-1m",
-          "last_modified": "2026-11-06T14:08:43.000Z",
-          "downloads": 1255,
-          "likes": 0,
-          "tags": [
-            "language:en",
-            "license:cc-by-nc-4.0",
-            "size_categories:100M<n<1B",
-            "format:parquet",
-            "modality:tabular",
-            "modality:text",
-            "library:datasets",
-            "library:dask",
-            "library:polars",
-            "library:mlcroissant",
-            "region:us",
-            "finance",
-            "options",
-            "india",
-            "nifty"
-          ],
-          "url": "https://huggingface.co/datasets/professorRakesh/india-index-options-1m"
-        },
-        {
           "id": "bsakash137/india-index-options-1m",
           "last_modified": "2026-11-17T16:49:04.000Z",
-          "downloads": 1040,
+          "downloads": 1083,
           "likes": 0,
           "tags": [
             "language:en",
@@ -135,9 +159,33 @@
           "url": "https://huggingface.co/datasets/bsakash137/india-index-options-1m"
         },
         {
+          "id": "professorRakesh/india-index-options-1m",
+          "last_modified": "2026-11-06T14:08:43.000Z",
+          "downloads": 997,
+          "likes": 0,
+          "tags": [
+            "language:en",
+            "license:cc-by-nc-4.0",
+            "size_categories:100M<n<1B",
+            "format:parquet",
+            "modality:tabular",
+            "modality:text",
+            "library:datasets",
+            "library:dask",
+            "library:polars",
+            "library:mlcroissant",
+            "region:us",
+            "finance",
+            "options",
+            "india",
+            "nifty"
+          ],
+          "url": "https://huggingface.co/datasets/professorRakesh/india-index-options-1m"
+        },
+        {
           "id": "codepyx23/india-index-options-1m",
           "last_modified": "2026-09-08T19:30:45.000Z",
-          "downloads": 921,
+          "downloads": 929,
           "likes": 1,
           "tags": [
             "language:en",
@@ -181,30 +229,6 @@
             "nifty"
           ],
           "url": "https://huggingface.co/datasets/Ashishkumarchauhan/india-index-options-1m"
-        },
-        {
-          "id": "RahulRao44/india-index-options-1m",
-          "last_modified": "2026-11-15T21:08:18.000Z",
-          "downloads": 157,
-          "likes": 0,
-          "tags": [
-            "language:en",
-            "license:cc-by-nc-4.0",
-            "size_categories:100M<n<1B",
-            "format:parquet",
-            "modality:tabular",
-            "modality:text",
-            "library:datasets",
-            "library:dask",
-            "library:polars",
-            "library:mlcroissant",
-            "region:us",
-            "finance",
-            "options",
-            "india",
-            "nifty"
-          ],
-          "url": "https://huggingface.co/datasets/RahulRao44/india-index-options-1m"
         },
         {
           "id": "sarVesh1233/india-index-options-1m",
@@ -253,30 +277,6 @@
             "nifty"
           ],
           "url": "https://huggingface.co/datasets/Dhanush287/india-index-options-1m"
-        },
-        {
-          "id": "bheekharam005/india-index-options-1m",
-          "last_modified": "2026-12-03T14:11:56.000Z",
-          "downloads": 46,
-          "likes": 0,
-          "tags": [
-            "language:en",
-            "license:cc-by-nc-4.0",
-            "size_categories:100M<n<1B",
-            "format:parquet",
-            "modality:tabular",
-            "modality:text",
-            "library:datasets",
-            "library:dask",
-            "library:polars",
-            "library:mlcroissant",
-            "region:us",
-            "finance",
-            "options",
-            "india",
-            "nifty"
-          ],
-          "url": "https://huggingface.co/datasets/bheekharam005/india-index-options-1m"
         }
       ],
       "result_count": 11
@@ -305,8 +305,8 @@
       "sources": [
         {
           "id": "average-developer/stocks-INDIAVIX-1D-candles",
-          "last_modified": "2026-12-19T00:20:33.000Z",
-          "downloads": 485,
+          "last_modified": "2026-12-20T00:21:27.000Z",
+          "downloads": 570,
           "likes": 0,
           "tags": [
             "size_categories:n<1K",
@@ -331,6 +331,24 @@
       "query_url": "https://api.github.com/search/repositories?q=NIFTY+options+backtest&per_page=20&sort=updated",
       "status": "OK",
       "sources": [
+        {
+          "full_name": "helloupendra/algorithmic-trading-engine",
+          "description": "Self-hosted, source-available paper-trading desk for Indian F&O. .NET 10 API, Python engine, React console, TimescaleDB. Live ticks, the option chain recorded every minute, backtests over stored history, risk rules.",
+          "default_branch": "main",
+          "pushed_at": "2026-12-20T07:09:08Z",
+          "stars": 4,
+          "license": "NOASSERTION",
+          "url": "https://github.com/helloupendra/algorithmic-trading-engine"
+        },
+        {
+          "full_name": "ONKAR-PATIL-01/optwise-dashboard",
+          "description": "Broker-style options backtesting dashboard for NIFTY — static front-end",
+          "default_branch": "main",
+          "pushed_at": "2026-12-19T19:30:08Z",
+          "stars": 0,
+          "license": null,
+          "url": "https://github.com/ONKAR-PATIL-01/optwise-dashboard"
+        },
         {
           "full_name": "tiger1247/nifty-signal-desk",
           "description": "Local Python dashboard for Nifty 50 and Bank Nifty signals, historical replay, option estimates and strategy backtests.",
@@ -375,15 +393,6 @@
           "stars": 0,
           "license": null,
           "url": "https://github.com/gokuls456/straddlecore"
-        },
-        {
-          "full_name": "helloupendra/algorithmic-trading-engine",
-          "description": "Self-hosted, source-available paper-trading desk for Indian F&O. .NET 10 API, Python engine, React console, TimescaleDB. Live ticks, the option chain recorded every minute, backtests over stored history, risk rules.",
-          "default_branch": "main",
-          "pushed_at": "2026-12-17T17:35:12Z",
-          "stars": 4,
-          "license": "NOASSERTION",
-          "url": "https://github.com/helloupendra/algorithmic-trading-engine"
         },
         {
           "full_name": "abhayshakya1/NSE-derivatives-skills",
@@ -501,15 +510,6 @@
           "stars": 0,
           "license": null,
           "url": "https://github.com/kunnjganatraa/nifty-options-backtest"
-        },
-        {
-          "full_name": "shivam61/nifty-options-backtester",
-          "description": "This is repo for backtesting nifty option selling strategies ",
-          "default_branch": "main",
-          "pushed_at": "2026-11-24T18:13:30Z",
-          "stars": 0,
-          "license": null,
-          "url": "https://github.com/shivam61/nifty-options-backtester"
         }
       ],
       "result_count": 20
@@ -615,7 +615,7 @@
           "description": "Claude skills for intraday trading on NSE/BSE: index charts, option chain analytics, F&O strategies incl. option selling, sizing in lots with Indian charges, a PASS/BLOCK risk gate and broker-neutral tickets. Never places orders.",
           "default_branch": "main",
           "pushed_at": "2026-11-04T16:41:38Z",
-          "stars": 4,
+          "stars": 5,
           "license": "MIT",
           "url": "https://github.com/iamsanaur/indian-day-trader"
         },
@@ -729,5 +729,5 @@
     }
   ],
   "interpretation": "Search results are unverified discovery leads. A candidate only enters numerical testing after exact rules, data provenance, licensing and timestamp/contract coverage are audited. Do not treat stars, downloads, video views or author P&L claims as evidence.",
-  "new_unique_source_leads_added": 3
+  "new_unique_source_leads_added": 0
 }
