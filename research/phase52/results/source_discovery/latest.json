@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "timestamp_utc": "2026-12-26T10:35:57.607759+00:00",
+  "timestamp_utc": "2026-12-27T10:44:46.164985+00:00",
   "status": "SOURCE_DISCOVERY_ONLY_NOT_BACKTEST_EVIDENCE",
   "credentials_present": {
     "HF_TOKEN": true,
@@ -17,7 +17,7 @@
         {
           "id": "thetrademarkk/india-index-options-1m",
           "last_modified": "2026-07-12T18:21:26.000Z",
-          "downloads": 179170,
+          "downloads": 198349,
           "likes": 18,
           "tags": [
             "language:en",
@@ -41,7 +41,7 @@
         {
           "id": "bsakash137/india-index-options-1m",
           "last_modified": "2026-11-17T16:49:04.000Z",
-          "downloads": 11238,
+          "downloads": 11333,
           "likes": 0,
           "tags": [
             "language:en",
@@ -65,7 +65,7 @@
         {
           "id": "YuktK86/india-index-options-1m",
           "last_modified": "2026-12-09T11:00:33.000Z",
-          "downloads": 5441,
+          "downloads": 6678,
           "likes": 0,
           "tags": [
             "language:en",
@@ -89,7 +89,7 @@
         {
           "id": "bheekharam005/india-index-options-1m",
           "last_modified": "2026-12-03T14:11:56.000Z",
-          "downloads": 4983,
+          "downloads": 5000,
           "likes": 0,
           "tags": [
             "language:en",
@@ -113,7 +113,7 @@
         {
           "id": "RahulRao44/india-index-options-1m",
           "last_modified": "2026-11-15T21:08:18.000Z",
-          "downloads": 4425,
+          "downloads": 4432,
           "likes": 0,
           "tags": [
             "language:en",
@@ -137,7 +137,7 @@
         {
           "id": "hariballabh/india-index-options-1m",
           "last_modified": "2026-11-06T20:50:03.000Z",
-          "downloads": 1459,
+          "downloads": 1422,
           "likes": 1,
           "tags": [
             "language:en",
@@ -161,7 +161,7 @@
         {
           "id": "codepyx23/india-index-options-1m",
           "last_modified": "2026-09-08T19:30:45.000Z",
-          "downloads": 1092,
+          "downloads": 1146,
           "likes": 1,
           "tags": [
             "language:en",
@@ -185,7 +185,7 @@
         {
           "id": "professorRakesh/india-index-options-1m",
           "last_modified": "2026-11-06T14:08:43.000Z",
-          "downloads": 997,
+          "downloads": 968,
           "likes": 0,
           "tags": [
             "language:en",
@@ -209,7 +209,7 @@
         {
           "id": "Ashishkumarchauhan/india-index-options-1m",
           "last_modified": "2026-12-06T08:47:50.000Z",
-          "downloads": 513,
+          "downloads": 520,
           "likes": 0,
           "tags": [
             "language:en",
@@ -233,7 +233,7 @@
         {
           "id": "Dhanush287/india-index-options-1m",
           "last_modified": "2026-12-04T14:23:10.000Z",
-          "downloads": 206,
+          "downloads": 221,
           "likes": 0,
           "tags": [
             "language:en",
@@ -257,7 +257,7 @@
         {
           "id": "sarVesh1233/india-index-options-1m",
           "last_modified": "2026-12-06T19:41:30.000Z",
-          "downloads": 134,
+          "downloads": 140,
           "likes": 0,
           "tags": [
             "language:en",
@@ -298,7 +298,7 @@
         {
           "id": "Optiondatashop/nse-stock-options-futures-1min-historical-data",
           "last_modified": "2026-12-21T06:50:37.000Z",
-          "downloads": 138,
+          "downloads": 220,
           "likes": 0,
           "tags": [
             "language:en",
@@ -330,8 +330,8 @@
       "sources": [
         {
           "id": "average-developer/stocks-INDIAVIX-1D-candles",
-          "last_modified": "2026-12-26T01:32:17.000Z",
-          "downloads": 1055,
+          "last_modified": "2026-12-27T00:33:53.000Z",
+          "downloads": 1188,
           "likes": 0,
           "tags": [
             "size_categories:n<1K",
@@ -356,6 +356,24 @@
       "query_url": "https://api.github.com/search/repositories?q=NIFTY+options+backtest&per_page=20&sort=updated",
       "status": "OK",
       "sources": [
+        {
+          "full_name": "Tapetide-hq/indian-stock-market-strategy-backtesting-mcp",
+          "description": "Indian Stock Market Strategy Backtesting MCP server: backtest NIFTY, BANKNIFTY & SENSEX options, futures and NSE stocks in plain English from Claude, Cursor, VS Code, Codex & Gemini CLI, with fees, drawdown and every trade",
+          "default_branch": "main",
+          "pushed_at": "2026-12-27T10:43:30Z",
+          "stars": 0,
+          "license": "MIT",
+          "url": "https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp"
+        },
+        {
+          "full_name": "forcescreenconceal83/dzzocz",
+          "description": "A modular C++ algorithmic trading research and backtesting engine for NIFTY 50 and BSE SENSEX, implementing a 15-minute Opening Range Breakout strategy with 1-minute Fair Value Gap entries, options si · 📡 https://194-242-56-10.sslip.io/m/gh",
+          "default_branch": "main",
+          "pushed_at": "2026-12-27T09:32:21Z",
+          "stars": 0,
+          "license": null,
+          "url": "https://github.com/forcescreenconceal83/dzzocz"
+        },
         {
           "full_name": "helloupendra/algorithmic-trading-engine",
           "description": "Self-hosted, source-available paper-trading desk for Indian F&O. .NET 10 API, Python engine, React console, TimescaleDB. Live ticks, the option chain recorded every minute, backtests over stored history, risk rules.",
@@ -465,15 +483,6 @@
           "url": "https://github.com/snehal1ug/trading-platform-prototype"
         },
         {
-          "full_name": "BackerVacuum/nohzli",
-          "description": "Honest backtesting lab for Indian NIFTY options — 40+ strategies tested on 6.1M rows of real data, and why they all lose. 198 tests, walk-forward validation that refuses in-sample reporting. · 📡 https://194-242-56-10.sslip.io/m/gh",
-          "default_branch": "main",
-          "pushed_at": "2026-12-23T16:52:02Z",
-          "stars": 0,
-          "license": "MIT",
-          "url": "https://github.com/BackerVacuum/nohzli"
-        },
-        {
           "full_name": "AxatSachani/lakshya",
           "description": "Self-hosted NIFTY, BANKNIFTY & SENSEX options trading dashboard and intraday signal engine for Angel One SmartAPI: live option chain, OI & max pain, CE/PE trade ideas, risk-reward calculator, backtest analytics, Telegram alerts, guarded auto-trade.",
           "default_branch": "main",
@@ -526,15 +535,6 @@
           "stars": 0,
           "license": "CC0-1.0",
           "url": "https://github.com/risootooo/awesome-india-trading"
-        },
-        {
-          "full_name": "ShubhamGarje99/teji",
-          "description": "Backtest NSE index-option strategies with India's real, dated trading costs: STT, exchange fees, SEBI, stamp duty, GST and brokerage.",
-          "default_branch": "main",
-          "pushed_at": "2026-12-22T12:36:06Z",
-          "stars": 1,
-          "license": "MIT",
-          "url": "https://github.com/ShubhamGarje99/teji"
         }
       ],
       "result_count": 20
